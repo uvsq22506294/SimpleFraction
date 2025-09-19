@@ -1,0 +1,15 @@
+#fichiers compiles*
+*.class
+*.jar
+
+#dossier target (maven)
+/target/
+
+#fichier IDE
+*.iml
+/.idea/
+/.vscode/
+
+#logs
+.log
+
